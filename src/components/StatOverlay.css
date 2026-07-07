@@ -1,0 +1,51 @@
+.stat-overlay {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-family: system-ui, sans-serif;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+  user-select: none;
+}
+
+.stat-overlay button {
+  background: none;
+  border: none;
+  font-size: 13px;
+  color: #999;
+  cursor: pointer;
+  padding: 2px 4px;
+  font-weight: 500;
+}
+
+.stat-overlay button.active {
+  color: #1a7fd6;
+}
+
+.stat-overlay .divider {
+  color: #ccc;
+}
+
+.stat-overlay .stat {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  white-space: nowrap;
+}
+
+.arrow.up {
+  color: #2a9d3a;
+}
+
+.arrow.down {
+  color: #999;
+}

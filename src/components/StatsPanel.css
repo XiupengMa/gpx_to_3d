@@ -1,0 +1,52 @@
+.stats-panel {
+  background: #fff;
+  border: 1px solid #e2e2e2;
+  border-radius: 8px;
+  padding: 16px 18px;
+}
+
+.stats-panel h2 {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0 0 12px;
+  color: #333;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.stats-panel dl {
+  margin: 0;
+}
+
+.stats-panel .row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 7px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.stats-panel .row:last-child {
+  border-bottom: none;
+}
+
+.stats-panel .row.muted dt,
+.stats-panel .row.muted dd {
+  color: #999;
+  font-size: 12px;
+}
+
+.stats-panel dt {
+  font-size: 12px;
+  color: #777;
+  margin: 0;
+}
+
+.stats-panel dd {
+  font-size: 15px;
+  font-weight: 600;
+  color: #222;
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,35 @@
+.dropzone {
+  border: 2px dashed #ccc;
+  border-radius: 10px;
+  padding: 48px 24px;
+  text-align: center;
+  cursor: pointer;
+  background: #fafafa;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.dropzone:hover,
+.dropzone.dragging {
+  border-color: #1a7fd6;
+  background: #f0f7fd;
+}
+
+.dropzone-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 4px;
+}
+
+.dropzone-subtitle {
+  font-size: 13px;
+  color: #888;
+  margin: 0;
+}
+
+.dropzone-error {
+  margin-top: 12px;
+  color: #c0392b;
+  font-size: 13px;
+  font-weight: 500;
+}
